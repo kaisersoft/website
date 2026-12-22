@@ -12,7 +12,7 @@
 .earth{display:block;width:100%;height:auto;overflow:visible}
 .earth-link:hover,.earth-link:focus-visible{filter:drop-shadow(0 0 18px rgba(0,229,255,.32)) drop-shadow(0 0 32px rgba(66,223,255,.14));transform:scale(1.02)}
 .earth-link:focus-visible{outline:1px solid rgba(0,229,255,.5);outline-offset:6px;border-radius:50%}
-.earth-satellite-link{position:absolute;z-index:3;top:18%;right:9%;width:clamp(40px,25%,78px);display:block;text-decoration:none;cursor:pointer;opacity:0;transform:rotate(-15deg) scale(.96);transform-origin:center;filter:drop-shadow(0 0 7px rgba(0,220,255,.32)) drop-shadow(0 0 15px rgba(65,205,225,.16));animation:satelliteAppear 1.4s ease-out 10.2s forwards;transition:transform .24s ease,filter .24s ease}
+.earth-satellite-link{position:absolute;z-index:3;top:-3%;right:-18%;width:clamp(40px,25%,78px);display:block;text-decoration:none;cursor:pointer;opacity:0;transform:rotate(-15deg) scale(.96);transform-origin:center;filter:drop-shadow(0 0 7px rgba(0,220,255,.32)) drop-shadow(0 0 15px rgba(65,205,225,.16));animation:satelliteAppear 1.4s ease-out 10.2s forwards;transition:transform .24s ease,filter .24s ease}
 .earth-satellite{display:block;width:100%;height:auto;overflow:visible;pointer-events:none}
 .earth-satellite-link:hover,.earth-satellite-link:focus-visible{transform:rotate(-7deg) scale(1.18);filter:drop-shadow(0 0 11px rgba(0,229,255,.8)) drop-shadow(0 0 24px rgba(65,205,225,.42)) brightness(1.18)}
 .earth-satellite-link:focus-visible{outline:1px solid rgba(110,239,255,.75);outline-offset:5px;border-radius:50%}
